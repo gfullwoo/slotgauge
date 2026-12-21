@@ -4,9 +4,8 @@ Home
  Recreational Regulations 
  Groupers
  Groupers
- Gulf Gag Grouper Season Open Sept. 1-30, 2026
- FWC issued an executive order to set the recreational 2026 gag grouper season in Gulf state waters, excluding Monroe County, to Sept 1-30, consistent with the Gulf federal season. Harvest will be closed on Oct. 1 for the remainder of the year.
- Learn More
+ Gulf Scamp & Yellowmouth Grouper Recreational Harvest Closed Jan. 1 - June 30, 2027
+ FWC issued an executive order closing recreational harvest of scamp and yellowmouth grouper in Gulf state waters, excluding Monroe County, from Jan. 1 through June 30, 2027, consistent with the new Gulf federal season.
  New Regulations for Atlantic Gag and Black grouper Effective Oct. 28
  Changes include establishing a combined two-fish recreational vessel limit and prohibiting for-hire captain and crew bag limit retention. 
  Learn More
@@ -25,15 +24,6 @@ Harvest Prohibited
  Expand/Collapse Goliath
 Harvest Prohibited without Permit
 For more information on obtaining a permit through the Goliath Harvest Program, please visit MyFWC.com/Goliath.
- Gag
- Expand/Collapse Gag
- Min. Size Limit
- 24” TL
- Daily Bag Limit
- 2 per person within 4 grouper aggregate
-0 fish bag limit for Charter Captain and Crew
- Season
- Open September 1-30, 2026.
  Black
  Expand/Collapse Black
  Min. Size Limit
@@ -43,8 +33,16 @@ For more information on obtaining a permit through the Goliath Harvest Program, 
 State only: 0 fish bag limit for Charter Captain and Crew
  Season
  State: Open year-round
-Federal: Closed Feb. 1-March 31 seaward of 20 fathoms
-"The Edges" closed Jan 1 - Apr 30
+Federal: Closed Jan. 1 - June 30
+ Gag
+ Expand/Collapse Gag
+ Min. Size Limit
+ 24” TL
+ Daily Bag Limit
+ 2 per person within 4 grouper aggregate
+0 fish bag limit for Charter Captain and Crew
+ Season
+ Closed until September 1, 2027
  Red
  Expand/Collapse Red
  Min. Size Limit
@@ -53,9 +51,8 @@ Federal: Closed Feb. 1-March 31 seaward of 20 fathoms
  2 per person within the 4 grouper aggregate
 State only: 0 fish bag limit for Charter Captain and Crew
  Season
- State: Open year-round
-Federal: Closed Feb. 1-March 31 seaward of 20 fathoms
-"The Edges" closed from Jan. 1 - April 30.
+ Open year-round
+Except for area closures at Madison Swanson and Steamboat lump, closed year-round, and the "The Edges" closed from Jan. 1 - April 30.
  Scamp
  Expand/Collapse Scamp
  Min. Size Limit
@@ -63,9 +60,7 @@ Federal: Closed Feb. 1-March 31 seaward of 20 fathoms
  Daily Bag Limit
  Up to 4 per person within 4 grouper aggregate
  Season
- State: Open year-round
-Federal: Closed Feb. 1-March 31 seaward of 20 fathoms
-"The Edges" closed Jan 1 - Apr 30
+ Closed Jan. 1 - June 30
  Yellowfin
  Expand/Collapse Yellowfin
  Min. Size Limit
@@ -74,8 +69,7 @@ Federal: Closed Feb. 1-March 31 seaward of 20 fathoms
  Up to 4 per person within 4 grouper aggregate
  Season
  State: Open year-round
-Federal: Closed Feb. 1-March 31 seaward of 20 fathoms
-"The Edges" closed Jan 1 - Apr 30
+Federal: Closed Jan. 1 - June 30
  Yellowmouth
  Expand/Collapse Yellowmouth
  Min. Size Limit
@@ -84,8 +78,7 @@ Federal: None
  Daily Bag Limit
  Up to 4 per person within 4 grouper aggregate
  Season
- State: Open year-round
-Federal: Closed Feb. 1-March 31 seaward of 20 fathoms
+ Closed Jan. 1 - June 30
  Rock Hind/Red Hind
  Expand/Collapse Rock Hind/Red Hind
  Min. Size Limit
@@ -243,9 +236,6 @@ Reef fish gear requirements apply and must be landed with head and fins intact.
  Return 'Em Right
  A resource for anglers interested in best release practices
  Learn more
-20-Fathom Map
-View larger version of map.
-Several species of Gulf grouper (red, black, scamp, yellowfin and yellowmouth) are closed Feb. 1-March 31 seaward of the 20-fathom break. Recreational anglers are encouraged to use electronic charting equipment to plot the 20-fathom break by entering the established coordinates listed on the map below into a route.
 Monroe County: Several species of Atlantic grouper (red, black, yellowfin, yellowmouth, scamp, rock hind, red hind, coney and graysby) are closed Jan. 1 - April 30 in all state and federal waters of the Atlantic including all state waters off Monroe County (Atlantic and Gulf sides). During this closure, anglers can harvest grouper in open federal waters of the Gulf and return to port in Monroe County by traveling through closed state waters of the Atlantic as long as the vessel proceeds directly to port without stopping to fish.
 Additional Grouper Resources
  State Reef Fish Rule, 68B-14, F.A.C.

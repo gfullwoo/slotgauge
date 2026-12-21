@@ -50,13 +50,13 @@ Issued Date: November 5, 2026
 Effective Date: Monday, November 16, 2026
 MAP
  ATLANTIC CROAKER – COMMERCIAL FISHING OPERATIONS – CLOSURE
- FF-49-2026
-Issued Date: October 30, 2026
-Effective Date: 12:01 A.M., December 16, 2026
- ATLANTIC CROAKER – COMMERCIAL FISHING OPERATIONS – CLOSURE
  FF-51-2025
 Issued Date: December 2, 2025
 Effective Date: 12:01 A.M., December 16, 2025
+ ATLANTIC CROAKER – COMMERCIAL FISHING OPERATIONS – CLOSURE
+ FF-49-2026
+Issued Date: October 30, 2026
+Effective Date: 12:01 A.M., December 16, 2026
  ATLANTIC CROAKER – HOOK AND LINE OR FOR RECREATIONAL PURPOSES – CREEL LIMITS
  FF-24-2021
 Issued Date: March 30, 2021
@@ -65,6 +65,14 @@ Effective Date: 12:01 A.M., Thursday, April 15, 2021
  FF-73-2013
 Issued Date: December 18, 2013
 Effective Date: 12:01 A.M., Wednesday, January 1, 2014
+ BLACK DRUM – RECREATIONAL AND COMMERCIAL – COASTAL AND JOINT FISHING WATERS
+ FF-5-2027 
+Issued Date: December 16, 2026
+Effective Date: 12:01 A.M., January 1, 2027
+ BLACK SEA BASS – COMMERCIAL FISHING OPERATIONS – ATLANTIC OCEAN – NORTH OF CAPE HATTERAS 
+ FF-8-2027
+Issued Date: December 17, 2026
+Effective Date: 12:01 A.M., January 1, 2027
  BLACK SEA BASS – COMMERCIAL FISHING OPERATIONS – ATLANTIC OCEAN – NORTH OF CAPE HATTERAS 
  FF-6-2026
 Issued Date: December 15, 2025
@@ -73,13 +81,5 @@ Effective Date: 12:01 A.M., January 1, 2026
  FF-24-2026
 Issued Date: April 16, 2026
 Effective Date: 12:01 A.M., May 1, 2026
- BLUEFISH – COMMERCIAL – COASTAL AND JOINT FISHING WATERS 
- FF-23-2026
-Issued Date: April 10, 2026
-Effective Date: 12:01 A.M., April 13, 2026
- BLUEFISH – RECREATIONAL – COASTAL AND JOINT FISHING WATERS
- FF-1-2026
-Issued Date: December 10, 2025
-Effective Date: 12:01 A.M., Thursday, January 1, 2026
  On This Page Jump Links
  Off
